@@ -5,7 +5,7 @@
 ### B.Tech CSE (AI & ML) Student | Aspiring Software Developer
 
 <p>
-  <a href="https://github.com/Suryapratap-18">
+  <a href="https://github.com/code-suryaa">
     <img src="https://img.shields.io/badge/GitHub-Suryapratap--18-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
   </a>
   <a href="https://www.linkedin.com/in/surya-pratap-singh-00a018405/">
