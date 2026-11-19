@@ -6,12 +6,12 @@
 
 <p>
   <a href="https://github.com/code-suryaa">
-    <img src="https://img.shields.io/badge/GitHub-Suryapratap--18-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+    <img src="https://img.shields.io/badge/GitHub-code-suryaa-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
   </a>
-  <a href="https://www.linkedin.com/in/surya-pratap-singh-00a018405/">
+  <a href="https://www.linkedin.com/in/surya-codes/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://www.instagram.com/surya.dev.io/">
+  <a href="https://www.instagram.com/code.surya.io/">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="mailto:codesurya.io@gmail.com">
@@ -23,7 +23,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Suryapratap-18&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=code-suryaa&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
@@ -58,17 +58,17 @@ I believe in learning by doing, staying curious, and improving a little every da
 
 <div align="center">
 
-<a href="https://github.com/Suryapratap-18">
+<a href="https://github.com/code-suryaa">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Suryapratap-18&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="GitHub Statistics"/>
 </a>
 
-<a href="https://github.com/Suryapratap-18">
+<a href="https://github.com/code-suryaa">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryapratap-18&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/Suryapratap-18">
+<a href="https://github.com/code-suryaa">
   <img width="70%" src="https://streak-stats.demolab.com?user=Suryapratap-18&hide_border=true&theme=transparent" alt="GitHub Contribution Streak"/>
 </a>
 
@@ -80,7 +80,7 @@ I believe in learning by doing, staying curious, and improving a little every da
 
 **Learn • Build • Improve**
 
-<a href="https://github.com/Suryapratap-18?tab=repositories">
+<a href="https://github.com/code-suryaa?tab=repositories">
   <img src="https://img.shields.io/badge/Explore_My_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
 </a>
 
