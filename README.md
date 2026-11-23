@@ -40,23 +40,23 @@ I'm a first-year **B.Tech CSE (AI & ML)** student focused on turning ideas into 
 
 ---
 
-## 🚀 Featured Projects
-
-> Replace the links and descriptions below with your top pinned repositories to turn this into a live portfolio.
+### 🚀 Featured Project
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>📘 Project Name 1</h3>
-      <p>A brief 1–2 sentence description of what this project does and the problem it solves.</p>
-      <p><b>Tech:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-      <a href="https://github.com/code-suryaa">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Project Name 2</h3>
-      <p>A brief 1–2 sentence description of your Python, AI/ML, or C++ project.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>C++</code> <code>Git</code></p>
-      <a href="https://github.com/code-suryaa">View Repository →</a>
+    <td width="100%" valign="top">
+      <h3>🧠 QueryNest — AI-Powered Document Intelligence Platform</h3>
+      <p><b>Turn documents into answers.</b> Upload PDFs, ask questions in natural language, and get context-aware answers backed by relevant document sources.</p>
+      <ul>
+        <li>📄 <b>Fast Information Retrieval:</b> Eliminates manual searching through lengthy PDF documents.</li>
+        <li>💬 <b>Natural Language Q&A:</b> Query complex files conversationally using document context.</li>
+        <li>🔎 <b>Source Transparency:</b> Surfaces relevant document references alongside generated answers.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/code-suryaa/querynest">
+          <img src="https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View QueryNest on GitHub"/>
+        </a>
+      </p>
     </td>
   </tr>
 </table>
