@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hey, I'm Surya Pratap Singh 👋
+# Hi, I'm Surya Pratap Singh 👋
 
-### B.Tech CSE (AI & ML) Student | Aspiring Software Developer
+### B.Tech CSE (AI & ML) Student • Aspiring AI/ML & Software Engineer
 
 <p>
   <a href="https://github.com/code-suryaa">
-    <img src="https://img.shields.io/badge/GitHub-code-suryaa-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+    <img src="https://img.shields.io/badge/GitHub-code--suryaa-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
   </a>
   <a href="https://www.linkedin.com/in/surya-codes/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -15,11 +15,11 @@
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="mailto:codesurya.io@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Exploring+Software+Development;Learning+C%2B%2B+and+Python;Building+Projects+as+I+Learn;Improving+One+Step+at+a+Time" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Strong+Foundations+in+C%2B%2B+%26+Python;Exploring+AI%2C+Machine+Learning+%26+Data+Science;Solving+DSA+Problems+%26+Building+Real+Projects;Learn+%E2%80%A2+Build+%E2%80%A2+Ship+%E2%80%A2+Repeat" alt="Typing Animation"/>
 
 <br/>
 
@@ -31,57 +31,85 @@
 
 ## 👨‍💻 About Me
 
-I'm a first-year B.Tech CSE (AI & ML) student exploring software development and learning how to turn ideas into working projects.
+I'm a first-year **B.Tech CSE (AI & ML)** student focused on turning ideas into clean, working software. I believe in building strong computer science fundamentals and learning in public.
 
-- 🌱 Currently learning **C++, Data Structures & Algorithms, and Python**
-- 💻 Exploring software development through hands-on practice
-- 🧠 Working on improving my problem-solving skills
-- 🛠️ Learning Git, GitHub, and development tools
-- 🤝 Interested in collaborating and learning with other developers
-- 🎯 Focused on building strong fundamentals and useful projects
-
-I believe in learning by doing, staying curious, and improving a little every day.
+- 🔭 **Currently working on:** Core Data Structures & Algorithms (C++), Python for Data Science, and full-stack web projects.
+- 🌱 **Currently learning:** Machine Learning fundamentals, modern web development, and system design basics.
+- 🤝 **Open to:** Collaborating on open-source projects, hackathons, and student developer initiatives.
+- ⚡ **Philosophy:** *Learn by building, stay curious, and ship consistently.*
 
 ---
 
-## 🧰 Tech Stack
+## 🚀 Featured Projects
+
+> Replace the links and descriptions below with your top pinned repositories to turn this into a live portfolio.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📘 Project Name 1</h3>
+      <p>A brief 1–2 sentence description of what this project does and the problem it solves.</p>
+      <p><b>Tech:</b> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <a href="https://github.com/code-suryaa">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Project Name 2</h3>
+      <p>A brief 1–2 sentence description of your Python, AI/ML, or C++ project.</p>
+      <p><b>Tech:</b> <code>Python</code> <code>C++</code> <code>Git</code></p>
+      <a href="https://github.com/code-suryaa">View Repository →</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧰 Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode,figma&perline=5" alt="Tech Stack"/>
+**Languages**  
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js" alt="Languages"/>
+
+<br/><br/>
+
+**Tools & Design**  
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux" alt="Tools and Design"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/code-suryaa">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Suryapratap-18&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="GitHub Statistics"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=code-suryaa&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&title_color=8B5CF6&icon_color=8B5CF6&text_color=9CA3AF" alt="GitHub Statistics"/>
 </a>
-
 <a href="https://github.com/code-suryaa">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryapratap-18&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-suryaa&layout=compact&hide_border=true&theme=transparent&title_color=8B5CF6&text_color=9CA3AF" alt="Most Used Languages"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/code-suryaa">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Suryapratap-18&hide_border=true&theme=transparent" alt="GitHub Contribution Streak"/>
+  <img width="68%" src="https://streak-stats.demolab.com?user=code-suryaa&hide_border=true&theme=transparent&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=9CA3AF&dates=9CA3AF&currStreakNum=8B5CF6&sideNums=9CA3AF" alt="GitHub Contribution Streak"/>
 </a>
 
 </div>
 
 ---
 
-### Thanks for visiting my profile! 💜
+<div align="center">
+
+### Thanks for visiting! 💜
 
 **Learn • Build • Improve**
 
+<br/>
+
 <a href="https://github.com/code-suryaa?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_My_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+  <img src="https://img.shields.io/badge/Explore_My_Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
 </a>
 
 <br/><br/>
